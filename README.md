@@ -19,11 +19,11 @@
 
 ## 🆕 최신 리포트
 
-### [11월 마지막 주 : 퀀트 분석](reports/2026-11-27_quant.pdf)
-*특별호: 퀀트 분석*  
-2026-11-27 (금) · 📊 퀀트 분석
+### [증안펀드, 시장 바닥 형성하나?](reports/2026-11-30_daily.pdf)
+*산타 랠리 참여 기대되는 섹터들은?*  
+2026-11-30 (월) · 📰 Daily
 
-<p><a href="reports/2026-11-27_quant.pdf"><img src="previews/latest-1.png" width="32%" alt="p.1"></a> <a href="reports/2026-11-27_quant.pdf"><img src="previews/latest-2.png" width="32%" alt="p.2"></a> <a href="reports/2026-11-27_quant.pdf"><img src="previews/latest-3.png" width="32%" alt="p.3"></a> <a href="reports/2026-11-27_quant.pdf"><img src="previews/latest-4.png" width="32%" alt="p.4"></a> <a href="reports/2026-11-27_quant.pdf"><img src="previews/latest-5.png" width="32%" alt="p.5"></a> <a href="reports/2026-11-27_quant.pdf"><img src="previews/latest-6.png" width="32%" alt="p.6"></a></p>
+<p><a href="reports/2026-11-30_daily.pdf"><img src="previews/latest-1.png" width="32%" alt="p.1"></a> <a href="reports/2026-11-30_daily.pdf"><img src="previews/latest-2.png" width="32%" alt="p.2"></a> <a href="reports/2026-11-30_daily.pdf"><img src="previews/latest-3.png" width="32%" alt="p.3"></a> <a href="reports/2026-11-30_daily.pdf"><img src="previews/latest-4.png" width="32%" alt="p.4"></a> <a href="reports/2026-11-30_daily.pdf"><img src="previews/latest-5.png" width="32%" alt="p.5"></a> <a href="reports/2026-11-30_daily.pdf"><img src="previews/latest-6.png" width="32%" alt="p.6"></a></p>
 
 ## 📌 전망 추적
 
@@ -36,7 +36,7 @@
 | [F-003](theses/F-003.md) | 로봇주 시장 대비 강세 지속 | 11/24 | D+10 / 2027-01-08 | 초과수익 +10.3%p | ⏳ 진행 중 |
 | [F-004](theses/F-004.md) | 연말까지 화장품 > 반도체 | 11/26 | 2026-12-30 | 화장품 +0.0% · 반도체 +0.0% (차 +0.0%p) | ⏳ 진행 중 |
 | [F-005](theses/F-005.md) | 12월 FOMC 기준금리 인상 | 11/26 | 2026-12-09 | 등록 시점 CME FedWatch 12월 인상 확률 97.8% (리포트 기재) | ⏳ 결과 대기 |
-| [F-006](theses/F-006.md) | 美 10년물 1주 보합 (4.79~5.04%) | 11/24 | 2026-12-02 | 4.91% (11/24) · 범위 4.79~5.04% | ⏳ 진행 중 · 범위 안 |
+| [F-006](theses/F-006.md) | 美 10년물 1주 보합 (4.79~5.04%) | 11/24 | 2026-12-02 | 4.85% (11/25) · 범위 4.79~5.04% | ⏳ 진행 중 · 범위 안 |
 
 <p><a href="theses/F-001.md"><img src="tracking/charts/F-001.png" width="32%" alt="F-001"></a> <a href="theses/F-002.md"><img src="tracking/charts/F-002.png" width="32%" alt="F-002"></a> <a href="theses/F-003.md"><img src="tracking/charts/F-003.png" width="32%" alt="F-003"></a> <a href="theses/F-004.md"><img src="tracking/charts/F-004.png" width="32%" alt="F-004"></a> <a href="theses/F-006.md"><img src="tracking/charts/F-006.png" width="32%" alt="F-006"></a></p>
 
@@ -46,6 +46,7 @@
 
 | 날짜 | 구분 | 제목 |
 |---|---|---|
+| 2026-11-30 (월) | 📰 Daily | [증안펀드, 시장 바닥 형성하나?](reports/2026-11-30_daily.pdf) |
 | 2026-11-27 (금) | 📊 퀀트 분석 | [11월 마지막 주 : 퀀트 분석](reports/2026-11-27_quant.pdf) |
 | 2026-11-26 (목) | 📰 Daily | [금리 인상은 피할 수 없다.](reports/2026-11-26_daily.pdf) |
 | 2026-11-25 (수) | 📰 Daily | [하루짜리 복귀효과는 숏스퀴즈?](reports/2026-11-25_daily.pdf) |

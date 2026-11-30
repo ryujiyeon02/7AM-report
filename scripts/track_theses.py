@@ -135,6 +135,12 @@ def evaluate(t, px):
     dates = sorted(px[t["benchmark"]])
     base = t["baseline"]
     last = dates[-1]
+    codes = [c for cs in t["groups"].values() for c in cs] + [t["benchmark"]]
+    if any(base not in px.get(c, {}) for c in codes):
+        started = base < __import__("datetime").date.today().isoformat()
+        return {"id": t["id"], "title": t["title"], "baseline": base, "last": last,
+                "judge_date": t.get("final_date", "-"), "chart": None,
+                "now": "-", "status": "⏳ 데이터 수집 대기" if started else f"⏳ 시작 전 ({base[5:].replace('-', '/')})"}
     bench = basket_returns(px, [t["benchmark"]], dates, base)
     groups = {g: basket_returns(px, cs, dates, base) for g, cs in t["groups"].items()}
     excess = {g: {d: r[d] - bench[d] for d in r if d in bench} for g, r in groups.items()}
@@ -182,8 +188,8 @@ def evaluate(t, px):
 
     elif t["type"] == "outperform":
         g = next(iter(groups))
-        di = nth_trading_day(dates, base, t["interim_days"])
-        res["judge_date"] = f"D+{t['interim_days']} / {t['final_date']}"
+        di = nth_trading_day(dates, base, t["interim_days"]) if "interim_days" in t else None
+        res["judge_date"] = (f"D+{t['interim_days']} / " if "interim_days" in t else "") + t["final_date"]
         res["now"] = f"초과수익 {fmt(excess[g][last])}p"
         parts = []
         if di is not None:
@@ -194,11 +200,37 @@ def evaluate(t, px):
         else:
             res["status"] = "⏳ 진행 중" + (f" · {parts[0]}" if parts else "")
         res["chart_title"] = "Robotics basket vs. KOSPI"
+        if t["id"] != "F-003":
+            res["chart_title"] += f" ({t['baseline'][:4]}H1)" if t["final_date"].endswith("06-30") else ""
+        plot(t, [(g, groups[g], SERIES[0], False), ("KOSPI", bench, BENCH, True)], base, res)
+
+    elif t["type"] == "sequence":
+        g = next(iter(groups))
+        c1, c2, c3 = t["checkpoints"]
+        res["judge_date"] = " → ".join(c[5:].replace("-", "/") for c in t["checkpoints"])
+        res["now"] = f"바스켓 {fmt(groups[g][last])} (기준일 대비)"
+        lv = lambda d: 1 + groups[g][d] / 100  # noqa: E731
+        if last < c1:
+            res["status"] = f"⏳ 시작 전 ({c1[5:].replace('-', '/')})"
+        else:
+            def at(d):
+                return max(x for x in groups[g] if x <= d)
+            if last < c2:
+                res["status"] = "⏳ 1구간 진행 중"
+            else:
+                dip = lv(at(c2)) < lv(at(c1))
+                if not dip:
+                    res["status"] = "❌ 빗나감 (조정 없음)"
+                elif last < c3:
+                    res["status"] = "⏳ 조정 확인 · 재상승 대기"
+                else:
+                    res["status"] = "✅ 적중" if lv(at(c3)) > lv(at(c2)) else "❌ 빗나감 (재상승 없음)"
+        res["chart_title"] = "Robotics basket (CES dip & rebound)"
         plot(t, [(g, groups[g], SERIES[0], False), ("KOSPI", bench, BENCH, True)], base, res)
 
     elif t["type"] == "relative":
         a, b = list(t["groups"])
-        ko = {"Cosmetics": "화장품", "Semis": "반도체"}
+        ko = {"Cosmetics": "화장품", "Semis": "반도체", "KOSDAQ": "코스닥", "KOSPI ": "코스피"}
         cur = groups[a][last] - groups[b][last]
         res["judge_date"] = t["final_date"]
         res["now"] = f"{ko.get(a, a)} {fmt(groups[a][last])} · {ko.get(b, b)} {fmt(groups[b][last])} (차 {fmt(cur)}p)"

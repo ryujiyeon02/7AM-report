@@ -37,6 +37,9 @@
 | [F-004](theses/F-004.md) | 연말까지 화장품 > 반도체 | 11/26 | 2026-12-30 | 화장품 +0.0% · 반도체 +0.0% (차 +0.0%p) | ⏳ 진행 중 |
 | [F-005](theses/F-005.md) | 12월 FOMC 기준금리 인상 | 11/26 | 2026-12-09 | 등록 시점 CME FedWatch 12월 인상 확률 97.8% (리포트 기재) | ⏳ 결과 대기 |
 | [F-006](theses/F-006.md) | 美 10년물 1주 보합 (4.79~5.04%) | 11/24 | 2026-12-02 | 4.85% (11/25) · 범위 4.79~5.04% | ⏳ 진행 중 · 범위 안 |
+| [F-007](theses/F-007.md) | 12월 코스닥 성장주 우위 | 11/27 | 2026-12-30 | - | ⏳ 데이터 수집 대기 |
+| [F-008](theses/F-008.md) | 로봇주 CES 직후 조정 → 재상승 | 11/27 | 2027-01-29 | - | ⏳ 데이터 수집 대기 |
+| [F-009](theses/F-009.md) | 2027년 상반기 주도 산업: 로봇·휴머노이드 | 12/30 | 2027-06-30 | - | ⏳ 시작 전 (12/30) |
 
 <p><a href="theses/F-001.md"><img src="tracking/charts/F-001.png" width="32%" alt="F-001"></a> <a href="theses/F-002.md"><img src="tracking/charts/F-002.png" width="32%" alt="F-002"></a> <a href="theses/F-003.md"><img src="tracking/charts/F-003.png" width="32%" alt="F-003"></a> <a href="theses/F-004.md"><img src="tracking/charts/F-004.png" width="32%" alt="F-004"></a> <a href="theses/F-006.md"><img src="tracking/charts/F-006.png" width="32%" alt="F-006"></a></p>
 

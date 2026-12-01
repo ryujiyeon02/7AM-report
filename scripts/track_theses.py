@@ -326,6 +326,15 @@ def write_doc(t, r, names):
                   "*동일가중 바스켓, 배당·비용 미반영. 데이터: KRX 일별 종가.*", ""]
     else:
         lines += ["## 현재 상태", "", f"{r['status']} — {r['now']}", ""]
+    if t.get("revisions"):
+        lines += ["## 수정 이력", "",
+                  "*수정 이후에도 최초 판정 기준과 추적 기간은 그대로 유지합니다. 전체 기록: [REVISIONS.md](REVISIONS.md)*", ""]
+        for rv in t["revisions"]:
+            lines += [f"### {rv['date']} {rv['kind']}", "", f"> {rv['text']}", ""]
+            if rv.get("reasons"):
+                lines += ["**근거:**"] + [f"- {x}" for x in rv["reasons"]] + [""]
+            if rv.get("snapshot"):
+                lines += [f"**{rv['kind']} 시점 기록:** {rv['snapshot']}", ""]
     (THESES_DIR / f"{t['id']}.md").write_text("\n".join(lines), encoding="utf-8")
 
 
@@ -335,8 +344,11 @@ def main():
     CHARTS.mkdir(parents=True, exist_ok=True)
     THESES_DIR.mkdir(exist_ok=True)
     out = []
+    tags = {"수정": "✏️ 수정", "보완": "➕ 보완", "철회": "🚫 철회"}
     for t in db["theses"]:
         r = evaluate(t, px)
+        for rv in t.get("revisions", []):
+            r["status"] = f"{tags.get(rv['kind'], rv['kind'])}({rv['date'][5:].replace('-', '/')}) · " + r["status"]
         write_doc(t, r, db["names"])
         r.pop("chart_title", None)
         out.append(r)

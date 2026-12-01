@@ -45,6 +45,17 @@ def load_prices():
     return px
 
 
+def load_flows():
+    """tracking/flows.csv: date,code,frgn_net (외국인 순매수 수량)"""
+    p = ROOT / "tracking" / "flows.csv"
+    out = {}
+    if p.exists():
+        with open(p, encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                out[(r["date"], r["code"])] = float(r["frgn_net"])
+    return out
+
+
 def basket_returns(px, codes, dates, base):
     """기준일 대비 동일가중 바스켓 수익률(%) — 모든 종목 가격이 있는 날짜만"""
     out = {}
@@ -128,7 +139,7 @@ def evaluate(t, px):
                "judge_date": t["final_date"], "now": t.get("context", "-"), "chart": None,
                "last": max(px["KOSPI"])}
         o = t.get("outcome")
-        res["status"] = "⏳ 결과 대기" if o is None else ("✅ 적중" if o else "❌ 빗나감")
+        res["status"] = "결과 대기" if o is None else ("적중" if o else "빗나감")
         return res
     if t["type"] == "level_interval":
         return evaluate_level(t, px)
@@ -140,7 +151,7 @@ def evaluate(t, px):
         started = base < __import__("datetime").date.today().isoformat()
         return {"id": t["id"], "title": t["title"], "baseline": base, "last": last,
                 "judge_date": t.get("final_date", "-"), "chart": None,
-                "now": "-", "status": "⏳ 데이터 수집 대기" if started else f"⏳ 시작 전 ({base[5:].replace('-', '/')})"}
+                "now": "-", "status": "데이터 수집 대기" if started else f"시작 전 ({base[5:].replace('-', '/')})"}
     bench = basket_returns(px, [t["benchmark"]], dates, base)
     groups = {g: basket_returns(px, cs, dates, base) for g, cs in t["groups"].items()}
     excess = {g: {d: r[d] - bench[d] for d in r if d in bench} for g, r in groups.items()}
@@ -154,9 +165,9 @@ def evaluate(t, px):
         res["now"] = f"바스켓 {fmt(cur)} (허용 ±{band}%)"
         if last >= t["final_date"]:
             fin = groups[g][max(d for d in groups[g] if d <= t["final_date"])]
-            res["status"] = "✅ 적중" if abs(fin) <= band else "❌ 빗나감"
+            res["status"] = "적중" if abs(fin) <= band else "빗나감"
         else:
-            res["status"] = "⏳ 진행 중" + (" · 범위 안" if abs(cur) <= band else " · 범위 밖")
+            res["status"] = "진행 중" + (" · 범위 안" if abs(cur) <= band else " · 범위 밖")
         res["chart_title"] = "Semis basket vs. ±10% band"
 
         def band_fill(ax):
@@ -171,18 +182,18 @@ def evaluate(t, px):
         ko = {"Robotics": "로봇", "Large-cap battery": "대형 배터리", "Cathode materials": "양극재"}
         res["now"] = " · ".join(f"{ko.get(g, g)} {fmt(excess[g][last])}p" for g in t["groups"])
         if d1 is None:
-            res["status"] = f"⏳ 진행 중 (D+{len([d for d in dates if d > base])})"
+            res["status"] = f"진행 중 (D+{len([d for d in dates if d > base])})"
         else:
             s1 = excess[bat][d1] > 0
             if not s1:
-                res["status"] = "❌ 빗나감 (1단계 미충족)"
+                res["status"] = "빗나감 (1단계 미충족)"
             elif d2 is None:
-                res["status"] = "⏳ 1단계 충족 · 2단계 진행 중"
+                res["status"] = "1단계 충족 · 2단계 진행 중"
             else:
                 win = [d for d in dates if base < d <= d2]
                 pk_b = max(win, key=lambda d: excess[bat][d])
                 pk_m = max(win, key=lambda d: excess[mat][d])
-                res["status"] = "✅ 적중" if pk_m > pk_b else "❌ 빗나감 (2단계 미충족)"
+                res["status"] = "적중" if pk_m > pk_b else "빗나감 (2단계 미충족)"
         res["chart_title"] = "Excess return vs. KOSPI (%p)"
         plot(t, [(g, excess[g], SERIES[i], False) for i, g in enumerate(t["groups"])], base, res, unit="%p")
 
@@ -193,12 +204,12 @@ def evaluate(t, px):
         res["now"] = f"초과수익 {fmt(excess[g][last])}p"
         parts = []
         if di is not None:
-            parts.append("중간 " + ("✅" if excess[g][di] > 0 else "❌"))
+            parts.append("중간 " + ("적중" if excess[g][di] > 0 else "빗나감"))
         if last >= t["final_date"]:
             fin = excess[g][max(d for d in excess[g] if d <= t["final_date"])]
-            res["status"] = ("✅ 적중" if fin > 0 else "❌ 빗나감") + (f" ({parts[0]})" if parts else "")
+            res["status"] = ("적중" if fin > 0 else "빗나감") + (f" ({parts[0]})" if parts else "")
         else:
-            res["status"] = "⏳ 진행 중" + (f" · {parts[0]}" if parts else "")
+            res["status"] = "진행 중" + (f" · {parts[0]}" if parts else "")
         res["chart_title"] = "Robotics basket vs. KOSPI"
         if t["id"] != "F-003":
             res["chart_title"] += f" ({t['baseline'][:4]}H1)" if t["final_date"].endswith("06-30") else ""
@@ -211,22 +222,68 @@ def evaluate(t, px):
         res["now"] = f"바스켓 {fmt(groups[g][last])} (기준일 대비)"
         lv = lambda d: 1 + groups[g][d] / 100  # noqa: E731
         if last < c1:
-            res["status"] = f"⏳ 시작 전 ({c1[5:].replace('-', '/')})"
+            res["status"] = f"시작 전 ({c1[5:].replace('-', '/')})"
         else:
             def at(d):
                 return max(x for x in groups[g] if x <= d)
             if last < c2:
-                res["status"] = "⏳ 1구간 진행 중"
+                res["status"] = "1구간 진행 중"
             else:
                 dip = lv(at(c2)) < lv(at(c1))
                 if not dip:
-                    res["status"] = "❌ 빗나감 (조정 없음)"
+                    res["status"] = "빗나감 (조정 없음)"
                 elif last < c3:
-                    res["status"] = "⏳ 조정 확인 · 재상승 대기"
+                    res["status"] = "조정 확인 · 재상승 대기"
                 else:
-                    res["status"] = "✅ 적중" if lv(at(c3)) > lv(at(c2)) else "❌ 빗나감 (재상승 없음)"
+                    res["status"] = "적중" if lv(at(c3)) > lv(at(c2)) else "빗나감 (재상승 없음)"
         res["chart_title"] = "Robotics basket (CES dip & rebound)"
         plot(t, [(g, groups[g], SERIES[0], False), ("KOSPI", bench, BENCH, True)], base, res)
+
+    elif t["type"] == "semis_santa":
+        g = next(iter(groups))
+        band, mid, fin = t["band_pct"], t["mid_date"], t["final_date"]
+        res["judge_date"] = f"{mid[5:].replace('-', '/')} / {fin[5:].replace('-', '/')}"
+        res["now"] = f"바스켓 {fmt(groups[g][last])} (허용 ±{band}%)"
+        parts = []
+        if last >= mid:
+            m = groups[g][max(d for d in groups[g] if d <= mid)]
+            parts.append("① " + ("적중" if abs(m) <= band else "빗나감"))
+        else:
+            parts.append("① 진행 중" + (" · 범위 안" if abs(groups[g][last]) <= band else " · 범위 밖"))
+        flows = load_flows()
+        res_lv = t["resistance"]
+        win = [d for d in dates if mid < d <= fin]
+        streak, broke = 0, False
+        for d in win:
+            above = all(px[c].get(d, 0) > lv for c, lv in res_lv.items())
+            streak = streak + 1 if above else 0
+            broke = broke or streak >= t["breakout_days"]
+        fnet = sum(flows.get((d, c), 0) for d in win for c in res_lv)
+        if last < fin:
+            parts.append("② 대기" if last <= mid else ("② 조건 충족" if broke and fnet > 0 else "② 진행 중"))
+        else:
+            if broke and fnet > 0:
+                m = max(d for d in groups[g] if d <= mid)
+                f = max(d for d in groups[g] if d <= fin)
+                parts.append("② " + ("적중" if groups[g][f] > groups[g][m] else "빗나감"))
+            else:
+                parts.append("② 조건 미충족(판정 제외)")
+        pb = t["prev_year"]
+        codes_g = t["groups"][g]
+        b0 = "2026-11-30"
+        dec = (sum(px[c][last] / px[c][b0] for c in codes_g) / len(codes_g) - 1) * 100
+        if last >= fin:
+            fd = max(d for d in dates if d <= fin)
+            dec_f = (sum(px[c][fd] / px[c][b0] for c in codes_g) / len(codes_g) - 1) * 100
+            parts.append("③ " + ("적중" if dec_f < pb["return_pct"] else "빗나감"))
+        else:
+            parts.append(f"③ 진행 중 (12월 {fmt(dec)} vs 전년 {fmt(pb['return_pct'])})")
+        res["status"] = " · ".join(parts)
+        res["chart_title"] = "Semis basket vs. ±5% band (to 12/15)"
+
+        def band_fill(ax):
+            ax.axhspan(-band, band, color="#eef3fb", zorder=0)
+        plot(t, [(g, groups[g], SERIES[0], False), ("KOSPI", bench, BENCH, True)], base, res, extra=band_fill)
 
     elif t["type"] == "relative":
         a, b = list(t["groups"])
@@ -236,9 +293,9 @@ def evaluate(t, px):
         res["now"] = f"{ko.get(a, a)} {fmt(groups[a][last])} · {ko.get(b, b)} {fmt(groups[b][last])} (차 {fmt(cur)}p)"
         if last >= t["final_date"]:
             fd = max(d for d in groups[a] if d <= t["final_date"])
-            res["status"] = "✅ 적중" if groups[a][fd] > groups[b][fd] else "❌ 빗나감"
+            res["status"] = "적중" if groups[a][fd] > groups[b][fd] else "빗나감"
         else:
-            res["status"] = "⏳ 진행 중" + (" · 앞섬" if cur > 0 else " · 뒤짐" if cur < 0 else "")
+            res["status"] = "진행 중" + (" · 앞섬" if cur > 0 else " · 뒤짐" if cur < 0 else "")
         res["chart_title"] = f"{a} vs. {b} basket"
         plot(t, [(a, groups[a], SERIES[1], False), (b, groups[b], SERIES[0], False),
                  ("KOSPI", bench, BENCH, True)], base, res)
@@ -259,9 +316,9 @@ def evaluate_level(t, px):
     if t["target_date"] in ser:
         v = ser[t["target_date"]]
         err = (v - pt) * 100
-        res["status"] = ("✅ 적중" if lo <= v <= hi else "❌ 빗나감") + f" (오차 {err:+.0f}bp)"
+        res["status"] = ("적중" if lo <= v <= hi else "빗나감") + f" (오차 {err:+.0f}bp)"
     else:
-        res["status"] = "⏳ 진행 중" + (" · 범위 안" if lo <= ser[last] <= hi else " · 범위 밖")
+        res["status"] = "진행 중" + (" · 범위 안" if lo <= ser[last] <= hi else " · 범위 밖")
 
     fig, ax = plt.subplots(figsize=(6.4, 3.2), dpi=150)
     xs = list(range(len(ds)))
@@ -312,6 +369,11 @@ def write_doc(t, r, names):
         t["rule"],
         "",
     ]
+    if t.get("basket_note"):
+        lines += [f"*{t['basket_note']}*", ""]
+    if t.get("resistance"):
+        lines += ["## 매물대 기준", "", t["resistance_note"], ""] + \
+                 [f"- {names.get(c, c)}: {v:,}원" for c, v in t["resistance"].items()] + [""]
     if t["type"] == "level_interval":
         lines += ["## 관찰 대상", "", f"{names.get(t['series'], t['series'])}", "",
                   "## 현재 상태", "", f"{r['status']} — {r['now']}", "",
@@ -327,14 +389,14 @@ def write_doc(t, r, names):
     else:
         lines += ["## 현재 상태", "", f"{r['status']} — {r['now']}", ""]
     if t.get("revisions"):
-        lines += ["## 수정 이력", "",
-                  "*수정 이후에도 최초 판정 기준과 추적 기간은 그대로 유지합니다. 전체 기록: [REVISIONS.md](REVISIONS.md)*", ""]
+        lines += ["## 전망 변경 기록", "",
+                  "*변경 이후에도 최초 판정 기준과 추적 기간은 그대로 유지합니다. 전체 기록: [REVISIONS.md](REVISIONS.md)*", ""]
         for rv in t["revisions"]:
-            lines += [f"### {rv['date']} {rv['kind']}", "", f"> {rv['text']}", ""]
+            lines += [f"### {rv['date']}", "", f"> {rv['text']}", ""]
             if rv.get("reasons"):
                 lines += ["**근거:**"] + [f"- {x}" for x in rv["reasons"]] + [""]
             if rv.get("snapshot"):
-                lines += [f"**{rv['kind']} 시점 기록:** {rv['snapshot']}", ""]
+                lines += [f"**당시 기록:** {rv['snapshot']}", ""]
     (THESES_DIR / f"{t['id']}.md").write_text("\n".join(lines), encoding="utf-8")
 
 
@@ -344,11 +406,8 @@ def main():
     CHARTS.mkdir(parents=True, exist_ok=True)
     THESES_DIR.mkdir(exist_ok=True)
     out = []
-    tags = {"수정": "✏️ 수정", "보완": "➕ 보완", "철회": "🚫 철회"}
     for t in db["theses"]:
         r = evaluate(t, px)
-        for rv in t.get("revisions", []):
-            r["status"] = f"{tags.get(rv['kind'], rv['kind'])}({rv['date'][5:].replace('-', '/')}) · " + r["status"]
         write_doc(t, r, db["names"])
         r.pop("chart_title", None)
         out.append(r)

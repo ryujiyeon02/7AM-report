@@ -17,49 +17,50 @@
 
 **+α** : 주요 지표 발표 전날 학회원 토론 기반 지수 예측치 · 퀀트 분석(비정기)
 
-## 🆕 최신 리포트
+## 최신 리포트
 
 ### [증안펀드, 시장 바닥 형성하나?](reports/2026-11-30_daily.pdf)
 *산타 랠리 참여 기대되는 섹터들은?*  
-2026-11-30 (월) · 📰 Daily
+2026-11-30 (월) · Daily
 
 <p><a href="reports/2026-11-30_daily.pdf"><img src="previews/latest-1.png" width="32%" alt="p.1"></a> <a href="reports/2026-11-30_daily.pdf"><img src="previews/latest-2.png" width="32%" alt="p.2"></a> <a href="reports/2026-11-30_daily.pdf"><img src="previews/latest-3.png" width="32%" alt="p.3"></a> <a href="reports/2026-11-30_daily.pdf"><img src="previews/latest-4.png" width="32%" alt="p.4"></a> <a href="reports/2026-11-30_daily.pdf"><img src="previews/latest-5.png" width="32%" alt="p.5"></a> <a href="reports/2026-11-30_daily.pdf"><img src="previews/latest-6.png" width="32%" alt="p.6"></a></p>
 
-## 📌 전망 추적
+## 전망 추적
 
-리포트에서 검증 가능한 전망을 골라 **판정 기준을 미리 정해** 등록하고, 이후 실제 주가로 추적합니다. 동일가중 바스켓 기준이며 배당·비용은 반영하지 않습니다. 전망을 수정·철회해도 최초 판정 기준과 추적은 유지합니다 → [수정 이력](theses/REVISIONS.md)
+리포트에서 검증 가능한 전망을 골라 **판정 기준을 미리 정해** 등록하고, 이후 실제 주가로 추적합니다. 동일가중 바스켓 기준이며 배당·비용은 반영하지 않습니다. 전망이 바뀌어도 최초 판정 기준과 추적은 유지합니다 → [전망 변경 기록](theses/REVISIONS.md)
 
 | ID | 전망 | 기준일 | 판정 | 현재 | 상태 |
 |---|---|---|---|---|---|
-| [F-001](theses/F-001.md) | 반도체 연말 혼조세 유지 | 11/24 | 2026-12-30 | 바스켓 +8.4% (허용 ±10%) | ✏️ 수정(12/01) · ⏳ 진행 중 · 범위 안 |
-| [F-002](theses/F-002.md) | 로봇 → 대형 배터리 → 양극재 순환매 | 11/24 | D+20 / D+40 | 로봇 +12.7%p · 대형 배터리 +3.3%p · 양극재 +13.1%p | ⏳ 진행 중 (D+4) |
-| [F-003](theses/F-003.md) | 로봇주 시장 대비 강세 지속 | 11/24 | D+10 / 2027-01-08 | 초과수익 +12.7%p | ➕ 보완(12/01) · ⏳ 진행 중 |
-| [F-004](theses/F-004.md) | 연말까지 화장품 > 반도체 | 11/26 | 2026-12-30 | 화장품 -5.3% · 반도체 +14.5% (차 -19.8%p) | 🚫 철회(12/01) · ⏳ 진행 중 · 뒤짐 |
-| [F-005](theses/F-005.md) | 12월 FOMC 기준금리 인상 | 11/26 | 2026-12-09 | 등록 시점 CME FedWatch 12월 인상 확률 97.8% (리포트 기재) | ⏳ 결과 대기 |
-| [F-006](theses/F-006.md) | 美 10년물 1주 보합 (4.79~5.04%) | 11/24 | 2026-12-02 | 4.85% (11/25) · 범위 4.79~5.04% | ⏳ 진행 중 · 범위 안 |
-| [F-007](theses/F-007.md) | 12월 코스닥 성장주 우위 | 11/27 | 2026-12-30 | 코스닥 +3.9% · 코스피 +6.2% (차 -2.3%p) | ⏳ 진행 중 · 뒤짐 |
-| [F-008](theses/F-008.md) | 로봇주 CES 직후 조정 → 재상승 | 11/27 | 01/08 → 01/15 → 01/29 | 바스켓 +4.7% (기준일 대비) | ⏳ 시작 전 (01/08) |
-| [F-009](theses/F-009.md) | 2027년 상반기 주도 산업: 로봇·휴머노이드 | 12/30 | 2027-06-30 | - | ⏳ 시작 전 (12/30) |
+| [F-001](theses/F-001.md) | 반도체 연말 혼조세 유지 | 11/24 | 2026-12-30 | 바스켓 +8.4% (허용 ±10%) | 진행 중 · 범위 안 |
+| [F-002](theses/F-002.md) | 로봇 → 대형 배터리 → 양극재 순환매 | 11/24 | D+20 / D+40 | 로봇 +12.7%p · 대형 배터리 +3.3%p · 양극재 +13.1%p | 진행 중 (D+4) |
+| [F-003](theses/F-003.md) | 로봇주 시장 대비 강세 지속 | 11/24 | D+10 / 2027-01-08 | 초과수익 +12.7%p | 진행 중 |
+| [F-004](theses/F-004.md) | 연말까지 화장품 > 반도체 | 11/26 | 2026-12-30 | 화장품 -3.3% · 반도체 +14.9% (차 -18.2%p) | 진행 중 · 뒤짐 |
+| [F-005](theses/F-005.md) | 12월 FOMC 기준금리 인상 | 11/26 | 2026-12-09 | 등록 시점 CME FedWatch 12월 인상 확률 97.8% (리포트 기재) | 결과 대기 |
+| [F-006](theses/F-006.md) | 美 10년물 1주 보합 (4.79~5.04%) | 11/24 | 2026-12-02 | 4.85% (11/25) · 범위 4.79~5.04% | 진행 중 · 범위 안 |
+| [F-007](theses/F-007.md) | 12월 코스닥 성장주 우위 | 11/27 | 2026-12-30 | 코스닥 +3.9% · 코스피 +6.2% (차 -2.3%p) | 진행 중 · 뒤짐 |
+| [F-008](theses/F-008.md) | 로봇주 CES 직후 조정 → 재상승 | 11/27 | 01/08 → 01/15 → 01/29 | 바스켓 +4.7% (기준일 대비) | 시작 전 (01/08) |
+| [F-009](theses/F-009.md) | 2027년 상반기 주도 산업: 로봇·휴머노이드 | 12/30 | 2027-06-30 | - | 시작 전 (12/30) |
+| [F-010](theses/F-010.md) | 반도체 12/15까지 혼조, 매물대 돌파 시 산타랠리 | 11/30 | 12/15 / 12/30 | 바스켓 +0.0% (허용 ±5%) | ① 진행 중 · 범위 안 · ② 대기 · ③ 진행 중 (12월 +0.0% vs 전년 +21.1%) |
 
-<p><a href="theses/F-001.md"><img src="tracking/charts/F-001.png" width="32%" alt="F-001"></a> <a href="theses/F-002.md"><img src="tracking/charts/F-002.png" width="32%" alt="F-002"></a> <a href="theses/F-003.md"><img src="tracking/charts/F-003.png" width="32%" alt="F-003"></a> <a href="theses/F-004.md"><img src="tracking/charts/F-004.png" width="32%" alt="F-004"></a> <a href="theses/F-006.md"><img src="tracking/charts/F-006.png" width="32%" alt="F-006"></a> <a href="theses/F-007.md"><img src="tracking/charts/F-007.png" width="32%" alt="F-007"></a> <a href="theses/F-008.md"><img src="tracking/charts/F-008.png" width="32%" alt="F-008"></a></p>
+<p><a href="theses/F-001.md"><img src="tracking/charts/F-001.png" width="32%" alt="F-001"></a> <a href="theses/F-002.md"><img src="tracking/charts/F-002.png" width="32%" alt="F-002"></a> <a href="theses/F-003.md"><img src="tracking/charts/F-003.png" width="32%" alt="F-003"></a> <a href="theses/F-004.md"><img src="tracking/charts/F-004.png" width="32%" alt="F-004"></a> <a href="theses/F-006.md"><img src="tracking/charts/F-006.png" width="32%" alt="F-006"></a> <a href="theses/F-007.md"><img src="tracking/charts/F-007.png" width="32%" alt="F-007"></a> <a href="theses/F-008.md"><img src="tracking/charts/F-008.png" width="32%" alt="F-008"></a> <a href="theses/F-010.md"><img src="tracking/charts/F-010.png" width="32%" alt="F-010"></a></p>
 
 <sub>마지막 갱신: 2026-11-30 종가 · 데이터: KRX 일별 종가</sub>
 
-## 📚 리포트 목록
+## 리포트 목록
 
 | 날짜 | 구분 | 제목 |
 |---|---|---|
-| 2026-11-30 (월) | 📰 Daily | [증안펀드, 시장 바닥 형성하나?](reports/2026-11-30_daily.pdf) |
-| 2026-11-27 (금) | 📊 퀀트 분석 | [11월 마지막 주 : 퀀트 분석](reports/2026-11-27_quant.pdf) |
-| 2026-11-26 (목) | 📰 Daily | [금리 인상은 피할 수 없다.](reports/2026-11-26_daily.pdf) |
-| 2026-11-25 (수) | 📰 Daily | [하루짜리 복귀효과는 숏스퀴즈?](reports/2026-11-25_daily.pdf) |
-| 2026-11-24 (화) | 📰 Daily | [강력한 신뢰회복 이벤트](reports/2026-11-24_daily.pdf) |
-| 2026-11-23 (월) | 📰 Daily | [바닥은 도대체 어디에](reports/2026-11-23_daily.pdf) |
-| 2026-11-20 (금) | 📰 Daily | [앤트로픽이 불러올 파장, P or N](reports/2026-11-20_daily.pdf) |
-| 2026-11-19 (목) | 📰 Daily | [진짜로 빅스텝?](reports/2026-11-19_daily.pdf) |
-| 2026-11-18 (수) | 📰 Daily | [루빈효과 vs 오너 리스크](reports/2026-11-18_daily.pdf) |
-| 2026-11-17 (화) | 📰 Daily | [엔비디아발 AI 투매](reports/2026-11-17_daily.pdf) |
-| 2026-11-16 (월) | 📰 Daily | [안개 낀 증시](reports/2026-11-16_daily.pdf) |
-| 2026-11-14 (토) | 📰 Daily | [코스닥 다시 부활하나](reports/2026-11-14_daily.pdf) |
-| 2026-11-13 (금) | 📰 Daily | [젠슨 황 시대 끝났다.](reports/2026-11-13_daily.pdf) |
-| 2026-11-12 (목) | 📰 Daily | [반도체 반등할까?](reports/2026-11-12_daily.pdf) |
+| 2026-11-30 (월) | Daily | [증안펀드, 시장 바닥 형성하나?](reports/2026-11-30_daily.pdf) |
+| 2026-11-27 (금) | 퀀트 분석 | [11월 마지막 주 : 퀀트 분석](reports/2026-11-27_quant.pdf) |
+| 2026-11-26 (목) | Daily | [금리 인상은 피할 수 없다.](reports/2026-11-26_daily.pdf) |
+| 2026-11-25 (수) | Daily | [하루짜리 복귀효과는 숏스퀴즈?](reports/2026-11-25_daily.pdf) |
+| 2026-11-24 (화) | Daily | [강력한 신뢰회복 이벤트](reports/2026-11-24_daily.pdf) |
+| 2026-11-23 (월) | Daily | [바닥은 도대체 어디에](reports/2026-11-23_daily.pdf) |
+| 2026-11-20 (금) | Daily | [앤트로픽이 불러올 파장, P or N](reports/2026-11-20_daily.pdf) |
+| 2026-11-19 (목) | Daily | [진짜로 빅스텝?](reports/2026-11-19_daily.pdf) |
+| 2026-11-18 (수) | Daily | [루빈효과 vs 오너 리스크](reports/2026-11-18_daily.pdf) |
+| 2026-11-17 (화) | Daily | [엔비디아발 AI 투매](reports/2026-11-17_daily.pdf) |
+| 2026-11-16 (월) | Daily | [안개 낀 증시](reports/2026-11-16_daily.pdf) |
+| 2026-11-14 (토) | Daily | [코스닥 다시 부활하나](reports/2026-11-14_daily.pdf) |
+| 2026-11-13 (금) | Daily | [젠슨 황 시대 끝났다.](reports/2026-11-13_daily.pdf) |
+| 2026-11-12 (목) | Daily | [반도체 반등할까?](reports/2026-11-12_daily.pdf) |

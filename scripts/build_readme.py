@@ -30,9 +30,9 @@ PREVIEW_DIR = ROOT / "previews"
 PREVIEW_PAGES = 6
 
 TYPES = {
-    "daily": "📰 Daily",
-    "forecast": "🎯 지수 예측",
-    "quant": "📊 퀀트 분석",
+    "daily": "Daily",
+    "forecast": "지수 예측",
+    "quant": "퀀트 분석",
 }
 WEEKDAY = "월화수목금토일"
 
@@ -87,10 +87,10 @@ def thesis_section():
     rows = json.loads(st.read_text(encoding="utf-8"))
     if not rows:
         return []
-    L = ["## 📌 전망 추적\n",
+    L = ["## 전망 추적\n",
          "리포트에서 검증 가능한 전망을 골라 **판정 기준을 미리 정해** 등록하고, 이후 실제 주가로 추적합니다. "
          "동일가중 바스켓 기준이며 배당·비용은 반영하지 않습니다. "
-         "전망을 수정·철회해도 최초 판정 기준과 추적은 유지합니다 → [수정 이력](theses/REVISIONS.md)\n",
+         "전망이 바뀌어도 최초 판정 기준과 추적은 유지합니다 → [전망 변경 기록](theses/REVISIONS.md)\n",
          "| ID | 전망 | 기준일 | 판정 | 현재 | 상태 |",
          "|---|---|---|---|---|---|"]
     for r in rows:
@@ -122,7 +122,7 @@ def build():
     L.append("**+α** : 주요 지표 발표 전날 학회원 토론 기반 지수 예측치 · 퀀트 분석(비정기)\n")
 
     if latest:
-        L.append("## 🆕 최신 리포트\n")
+        L.append("## 최신 리포트\n")
         L.append(f"### [{latest['title']}]({latest['file']})")
         if latest.get("subtitle"):
             L.append(f"*{latest['subtitle']}*  ")
@@ -135,7 +135,7 @@ def build():
 
     L.extend(thesis_section())
 
-    L.append("## 📚 리포트 목록\n")
+    L.append("## 리포트 목록\n")
     L.append("| 날짜 | 구분 | 제목 |")
     L.append("|---|---|---|")
     for r in items:

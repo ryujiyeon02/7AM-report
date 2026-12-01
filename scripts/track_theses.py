@@ -133,6 +133,52 @@ def plot(t, series, base, out, unit="%", extra=None):
     plt.close(fig)
 
 
+def plot_zones(t, px):
+    """종목별 종가와 1차·2차 매물대 구간, 돌파 기준선"""
+    zc = {"1차": SERIES[0], "2차": SERIES[1]}
+    en = {"005930": "Samsung Elec.", "000660": "SK hynix"}
+    codes = list(t["zones"])
+    fig, axes = plt.subplots(1, len(codes), figsize=(10.4, 3.4), dpi=150)
+    for ax, c in zip(axes, codes):
+        hist = {}
+        with open(ROOT / "tracking" / "history" / f"{c}.csv", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                hist[r["date"]] = float(r["close"])
+        hist.update(px.get(c, {}))
+        days = sorted(hist)
+        xs, ys = range(len(days)), [hist[d] for d in days]
+        for k, (lo, hi, _) in t["zones"][c].items():
+            ax.axhspan(lo, hi, color=zc[k], alpha=0.16, linewidth=0, zorder=0)
+            ax.annotate(f"Zone {k[0]}\n{lo:,.0f}\n~{hi:,.0f}", (1.01, (lo + hi) / 2), xycoords=("axes fraction", "data"),
+                        va="center", ha="left", fontsize=7, color=TEXT, annotation_clip=False)
+        lv = t["resistance"][c]
+        ax.axhline(lv, color=TEXT2, linewidth=1, linestyle="--", zorder=2)
+        ax.annotate(f"breakout {lv:,.0f}", (len(days) + 21, lv), xytext=(0, 3), textcoords="offset points",
+                    ha="right", va="bottom", fontsize=7, color=TEXT2)
+        ax.plot(xs, ys, color=TEXT, linewidth=1.6, zorder=3)
+        ax.plot(len(days) - 1, ys[-1], "o", ms=4, color=TEXT, zorder=4)
+        ax.annotate(f"{days[-1][5:].replace('-', '/')}\n{ys[-1]:,.0f}", (len(days) - 1, ys[-1]), xytext=(6, 0),
+                    textcoords="offset points", ha="left", va="center", fontsize=8, color=TEXT,
+                    bbox=dict(boxstyle="round,pad=0.2", fc="white", ec="none", alpha=0.85))
+        step = max(1, len(days) // 6)
+        ax.set_xticks(range(0, len(days), step))
+        ax.set_xticklabels([days[i][5:].replace("-", "/") for i in range(0, len(days), step)])
+        ax.set_xlim(-0.5, len(days) + 22)
+        ax.set_title(f"{en.get(c, c)}  close vs. resistance zones (KRW)", loc="left", fontsize=10, color=TEXT, pad=8)
+        ax.grid(axis="y", color=GRID, linewidth=0.8)
+        for sp in ("top", "right"):
+            ax.spines[sp].set_visible(False)
+        for sp in ("left", "bottom"):
+            ax.spines[sp].set_color("#bdbdbd")
+        ax.tick_params(colors=TEXT2, labelsize=8)
+        ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{v:,.0f}"))
+    fig.tight_layout()
+    out = f"tracking/charts/{t['id']}-zones.png"
+    fig.savefig(ROOT / out, facecolor="white")
+    plt.close(fig)
+    return out
+
+
 def evaluate(t, px):
     if t["type"] == "event":
         res = {"id": t["id"], "title": t["title"], "baseline": t["baseline"],
@@ -284,6 +330,7 @@ def evaluate(t, px):
         def band_fill(ax):
             ax.axhspan(-band, band, color="#eef3fb", zorder=0)
         plot(t, [(g, groups[g], SERIES[0], False), ("KOSPI", bench, BENCH, True)], base, res, extra=band_fill)
+        res["zones_chart"] = plot_zones(t, px)
 
     elif t["type"] == "relative":
         a, b = list(t["groups"])
@@ -378,6 +425,8 @@ def write_doc(t, r, names):
             for k, (lo, hi, when) in zs.items():
                 lines.append(f"| {names.get(c, c)} | {k} 매물대 | {lo:,}~{hi:,}원 | {when} |")
         lines += ["", "돌파 기준선: " + ", ".join(f"{names.get(c, c)} {v:,}원" for c, v in t["resistance"].items()), ""]
+        if r.get("zones_chart"):
+            lines += [f"![{t['id']} 매물대](../{r['zones_chart']})", ""]
     if t["type"] == "level_interval":
         lines += ["## 관찰 대상", "", f"{names.get(t['series'], t['series'])}", "",
                   "## 현재 상태", "", f"{r['status']} — {r['now']}", "",

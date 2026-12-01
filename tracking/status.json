@@ -97,6 +97,7 @@
     "judge_date": "12/15 / 12/30",
     "now": "바스켓 +0.0% (허용 ±10%)",
     "status": "① 진행 중 · 범위 안 · ② 대기 · ③ 진행 중 (12월 +0.0% vs 전년 +21.1%)",
+    "zones_chart": "tracking/charts/F-010-zones.png",
     "chart": "tracking/charts/F-010.png"
   }
 ]

@@ -40,7 +40,7 @@
 | [F-007](theses/F-007.md) | 12월 코스닥 성장주 우위 | 11/27 | 2026-12-30 | 코스닥 +3.9% · 코스피 +6.2% (차 -2.3%p) | 진행 중 · 뒤짐 |
 | [F-008](theses/F-008.md) | 로봇주 CES 직후 조정 → 재상승 | 11/27 | 01/08 → 01/15 → 01/29 | 바스켓 +8.0% (기준일 대비) | 시작 전 (01/08) |
 | [F-009](theses/F-009.md) | 2027년 상반기 주도 산업: 로봇·휴머노이드 | 12/30 | 2027-06-30 | - | 시작 전 (12/30) |
-| [F-010](theses/F-010.md) | 반도체 12/15까지 혼조, 매물대 돌파 시 산타랠리 | 11/30 | 12/15 / 12/30 | 바스켓 +0.0% (허용 ±5%) | ① 진행 중 · 범위 안 · ② 대기 · ③ 진행 중 (12월 +0.0% vs 전년 +21.1%) |
+| [F-010](theses/F-010.md) | 반도체 12/15까지 혼조, 매물대 돌파 시 산타랠리 | 11/30 | 12/15 / 12/30 | 바스켓 +0.0% (허용 ±10%) | ① 진행 중 · 범위 안 · ② 대기 · ③ 진행 중 (12월 +0.0% vs 전년 +21.1%) |
 
 <p><a href="theses/F-001.md"><img src="tracking/charts/F-001.png" width="32%" alt="F-001"></a> <a href="theses/F-002.md"><img src="tracking/charts/F-002.png" width="32%" alt="F-002"></a> <a href="theses/F-003.md"><img src="tracking/charts/F-003.png" width="32%" alt="F-003"></a> <a href="theses/F-004.md"><img src="tracking/charts/F-004.png" width="32%" alt="F-004"></a> <a href="theses/F-006.md"><img src="tracking/charts/F-006.png" width="32%" alt="F-006"></a> <a href="theses/F-007.md"><img src="tracking/charts/F-007.png" width="32%" alt="F-007"></a> <a href="theses/F-008.md"><img src="tracking/charts/F-008.png" width="32%" alt="F-008"></a> <a href="theses/F-010.md"><img src="tracking/charts/F-010.png" width="32%" alt="F-010"></a></p>
 

@@ -279,7 +279,7 @@ def evaluate(t, px):
         else:
             parts.append(f"③ 진행 중 (12월 {fmt(dec)} vs 전년 {fmt(pb['return_pct'])})")
         res["status"] = " · ".join(parts)
-        res["chart_title"] = "Semis basket vs. ±5% band (to 12/15)"
+        res["chart_title"] = "Semis basket vs. ±10% band (to 12/15)"
 
         def band_fill(ax):
             ax.axhspan(-band, band, color="#eef3fb", zorder=0)

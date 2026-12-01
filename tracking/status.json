@@ -7,7 +7,8 @@
     "judge_date": "2026-12-30",
     "now": "바스켓 +8.4% (허용 ±10%)",
     "status": "진행 중 · 범위 안",
-    "chart": "tracking/charts/F-001.png"
+    "chart": "tracking/charts/F-001.png",
+    "hidden": true
   },
   {
     "id": "F-002",
@@ -37,7 +38,8 @@
     "judge_date": "2026-12-30",
     "now": "화장품 -3.3% · 반도체 +14.9% (차 -18.2%p)",
     "status": "진행 중 · 뒤짐",
-    "chart": "tracking/charts/F-004.png"
+    "chart": "tracking/charts/F-004.png",
+    "hidden": true
   },
   {
     "id": "F-005",

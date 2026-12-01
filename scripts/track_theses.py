@@ -463,6 +463,8 @@ def main():
         r = evaluate(t, px)
         write_doc(t, r, db["names"])
         r.pop("chart_title", None)
+        if t.get("hidden"):
+            r["hidden"] = True
         out.append(r)
     STATUS.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     for r in out:

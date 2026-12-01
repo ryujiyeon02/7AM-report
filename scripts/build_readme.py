@@ -84,7 +84,7 @@ def thesis_section():
     st = ROOT / "tracking" / "status.json"
     if not st.exists():
         return []
-    rows = json.loads(st.read_text(encoding="utf-8"))
+    rows = [r for r in json.loads(st.read_text(encoding="utf-8")) if not r.get("hidden")]
     if not rows:
         return []
     L = ["## 전망 추적\n",

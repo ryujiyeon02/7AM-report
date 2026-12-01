@@ -372,8 +372,12 @@ def write_doc(t, r, names):
     if t.get("basket_note"):
         lines += [f"*{t['basket_note']}*", ""]
     if t.get("resistance"):
-        lines += ["## 매물대 기준", "", t["resistance_note"], ""] + \
-                 [f"- {names.get(c, c)}: {v:,}원" for c, v in t["resistance"].items()] + [""]
+        lines += ["## 매물대 기준", "", t["resistance_note"], "",
+                  "| 종목 | 구분 | 가격대 | 형성 구간 |", "|---|---|---|---|"]
+        for c, zs in t.get("zones", {}).items():
+            for k, (lo, hi, when) in zs.items():
+                lines.append(f"| {names.get(c, c)} | {k} 매물대 | {lo:,}~{hi:,}원 | {when} |")
+        lines += ["", "돌파 기준선: " + ", ".join(f"{names.get(c, c)} {v:,}원" for c, v in t["resistance"].items()), ""]
     if t["type"] == "level_interval":
         lines += ["## 관찰 대상", "", f"{names.get(t['series'], t['series'])}", "",
                   "## 현재 상태", "", f"{r['status']} — {r['now']}", "",

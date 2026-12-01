@@ -19,11 +19,11 @@
 
 ## 최신 리포트
 
-### [증안펀드, 시장 바닥 형성하나?](reports/2026-11-30_daily.pdf)
-*산타 랠리 참여 기대되는 섹터들은?*  
-2026-11-30 (월) · Daily
+### [돌아온 매수세](reports/2026-12-01_daily.pdf)
+*AI의 다음 관문은 청문회*  
+2026-12-01 (화) · Daily
 
-<p><a href="reports/2026-11-30_daily.pdf"><img src="previews/latest-1.png" width="32%" alt="p.1"></a> <a href="reports/2026-11-30_daily.pdf"><img src="previews/latest-2.png" width="32%" alt="p.2"></a> <a href="reports/2026-11-30_daily.pdf"><img src="previews/latest-3.png" width="32%" alt="p.3"></a> <a href="reports/2026-11-30_daily.pdf"><img src="previews/latest-4.png" width="32%" alt="p.4"></a> <a href="reports/2026-11-30_daily.pdf"><img src="previews/latest-5.png" width="32%" alt="p.5"></a> <a href="reports/2026-11-30_daily.pdf"><img src="previews/latest-6.png" width="32%" alt="p.6"></a></p>
+<p><a href="reports/2026-12-01_daily.pdf"><img src="previews/latest-1.png" width="32%" alt="p.1"></a> <a href="reports/2026-12-01_daily.pdf"><img src="previews/latest-2.png" width="32%" alt="p.2"></a> <a href="reports/2026-12-01_daily.pdf"><img src="previews/latest-3.png" width="32%" alt="p.3"></a> <a href="reports/2026-12-01_daily.pdf"><img src="previews/latest-4.png" width="32%" alt="p.4"></a> <a href="reports/2026-12-01_daily.pdf"><img src="previews/latest-5.png" width="32%" alt="p.5"></a> <a href="reports/2026-12-01_daily.pdf"><img src="previews/latest-6.png" width="32%" alt="p.6"></a></p>
 
 ## 전망 추적
 
@@ -34,7 +34,7 @@
 | [F-002](theses/F-002.md) | 로봇 → 대형 배터리 → 양극재 순환매 | 11/24 | D+20 / D+40 | 로봇 +12.8%p · 대형 배터리 +3.3%p · 양극재 +13.1%p | 진행 중 (D+4) |
 | [F-003](theses/F-003.md) | 로봇주 시장 대비 강세 지속 | 11/24 | D+10 / 2027-01-08 | 초과수익 +12.8%p | 진행 중 |
 | [F-005](theses/F-005.md) | 12월 FOMC 기준금리 인상 | 11/26 | 2026-12-09 | 등록 시점 CME FedWatch 12월 인상 확률 97.8% (리포트 기재) | 결과 대기 |
-| [F-006](theses/F-006.md) | 美 10년물 1주 보합 (4.79~5.04%) | 11/24 | 2026-12-02 | 4.85% (11/25) · 범위 4.79~5.04% | 진행 중 · 범위 안 |
+| [F-006](theses/F-006.md) | 美 10년물 1주 보합 (4.79~5.04%) | 11/24 | 2026-12-02 | 4.94% (11/27) · 범위 4.79~5.04% | 진행 중 · 범위 안 |
 | [F-007](theses/F-007.md) | 12월 코스닥 성장주 우위 | 11/27 | 2026-12-30 | 코스닥 +3.9% · 코스피 +6.2% (차 -2.3%p) | 진행 중 · 뒤짐 |
 | [F-008](theses/F-008.md) | 로봇주 CES 직후 조정 → 재상승 | 11/27 | 01/08 → 01/15 → 01/29 | 바스켓 +8.0% (기준일 대비) | 시작 전 (01/08) |
 | [F-009](theses/F-009.md) | 2027년 상반기 주도 산업: 로봇·휴머노이드 | 12/30 | 2027-06-30 | - | 시작 전 (12/30) |
@@ -49,6 +49,7 @@
 
 | 날짜 | 구분 | 제목 |
 |---|---|---|
+| 2026-12-01 (화) | Daily | [돌아온 매수세](reports/2026-12-01_daily.pdf) |
 | 2026-11-30 (월) | Daily | [증안펀드, 시장 바닥 형성하나?](reports/2026-11-30_daily.pdf) |
 | 2026-11-27 (금) | 퀀트 분석 | [11월 마지막 주 : 퀀트 분석](reports/2026-11-27_quant.pdf) |
 | 2026-11-26 (목) | Daily | [금리 인상은 피할 수 없다.](reports/2026-11-26_daily.pdf) |

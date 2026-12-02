@@ -466,7 +466,22 @@ def main():
         if t.get("hidden"):
             r["hidden"] = True
         out.append(r)
+    watches = []
+    for w in db.get("watches", []):
+        ser = px.get(w["series"], {})
+        hit = [d for d in sorted(ser) if d >= w["start"] and ser[d] > w["level"]]
+        last = max(ser) if ser else None
+        wr = {"id": w["id"], "title": w["title"], "level": w["level"],
+              "now": f"{ser[last]:.2f}% ({last[5:].replace('-', '/')})" if last else "-",
+              "status": f"경계선 돌파 ({hit[0][5:].replace('-', '/')} {ser[hit[0]]:.2f}%)" if hit else "경계선 아래",
+              "affects": w["affects"]}
+        watches.append(wr)
+        if hit:
+            for r in out:
+                if r["id"] in w["affects"]:
+                    r["status"] += f" · 재검토 조건 발생({w['id']})"
     STATUS.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (ROOT / "tracking" / "watches.json").write_text(json.dumps(watches, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     for r in out:
         print(r["id"], r["status"], "|", r["now"])
 

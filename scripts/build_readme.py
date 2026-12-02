@@ -79,6 +79,20 @@ def render_preview(pdf_path):
     return names
 
 
+def watch_section():
+    """tracking/watches.json: 적중 판정이 없는 경계선(대응 규칙)"""
+    wp = ROOT / "tracking" / "watches.json"
+    if not wp.exists():
+        return ""
+    ws = json.loads(wp.read_text(encoding="utf-8"))
+    if not ws:
+        return ""
+    out = ["\n**경계선** (예측이 아닌 대응 규칙이라 적중 판정 없음)\n", "| ID | 경계선 | 현재 | 상태 | 재검토 대상 |", "|---|---|---|---|---|"]
+    for w in ws:
+        out.append(f"| {w['id']} | {w['title']} | {w['now']} | {w['status']} | {', '.join(w['affects'])} |")
+    return "\n".join(out) + "\n"
+
+
 def thesis_section():
     """tracking/status.json(scripts/track_theses.py 결과)이 있으면 전망 추적 섹션을 만듦"""
     st = ROOT / "tracking" / "status.json"
@@ -91,6 +105,7 @@ def thesis_section():
          "리포트에서 검증 가능한 전망을 골라 **판정 기준을 미리 정해** 등록하고, 이후 실제 주가로 추적합니다. "
          "동일가중 바스켓 기준이며 배당·비용은 반영하지 않습니다. "
          "전망이 바뀌어도 최초 판정 기준과 추적은 유지합니다 → [전망 변경 기록](theses/REVISIONS.md)\n",
+         watch_section(),
          "| ID | 전망 | 기준일 | 판정 | 현재 | 상태 |",
          "|---|---|---|---|---|---|"]
     for r in rows:

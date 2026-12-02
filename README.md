@@ -19,8 +19,8 @@
 
 ## 최신 리포트
 
-### [돌아온 매수세](reports/2026-12-02_daily.pdf)
-*AI의 다음 관문은 청문회*  
+### [반도체 규제 3 Act](reports/2026-12-02_daily.pdf)
+*편입 여부와 미국 10년물을 잘 살펴보자.*  
 2026-12-02 (수) · Daily
 
 <p><a href="reports/2026-12-02_daily.pdf"><img src="previews/latest-1.png" width="32%" alt="p.1"></a> <a href="reports/2026-12-02_daily.pdf"><img src="previews/latest-2.png" width="32%" alt="p.2"></a> <a href="reports/2026-12-02_daily.pdf"><img src="previews/latest-3.png" width="32%" alt="p.3"></a> <a href="reports/2026-12-02_daily.pdf"><img src="previews/latest-4.png" width="32%" alt="p.4"></a> <a href="reports/2026-12-02_daily.pdf"><img src="previews/latest-5.png" width="32%" alt="p.5"></a> <a href="reports/2026-12-02_daily.pdf"><img src="previews/latest-6.png" width="32%" alt="p.6"></a></p>
@@ -49,7 +49,7 @@
 
 | 날짜 | 구분 | 제목 |
 |---|---|---|
-| 2026-12-02 (수) | Daily | [돌아온 매수세](reports/2026-12-02_daily.pdf) |
+| 2026-12-02 (수) | Daily | [반도체 규제 3 Act](reports/2026-12-02_daily.pdf) |
 | 2026-12-01 (화) | Daily | [돌아온 매수세](reports/2026-12-01_daily.pdf) |
 | 2026-11-30 (월) | Daily | [증안펀드, 시장 바닥 형성하나?](reports/2026-11-30_daily.pdf) |
 | 2026-11-27 (금) | 퀀트 분석 | [11월 마지막 주 : 퀀트 분석](reports/2026-11-27_quant.pdf) |

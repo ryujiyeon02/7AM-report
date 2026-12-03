@@ -19,11 +19,11 @@
 
 ## 최신 리포트
 
-### [반도체 규제 3 Act](reports/2026-12-02_daily.pdf)
-*편입 여부와 미국 10년물을 잘 살펴보자.*  
-2026-12-02 (수) · Daily
+### [젠슨황 악재 또 터질까](reports/2026-12-03_daily.pdf)
+*반도체 앞길에 여러 갈래*  
+2026-12-03 (목) · Daily
 
-<p><a href="reports/2026-12-02_daily.pdf"><img src="previews/latest-1.png" width="32%" alt="p.1"></a> <a href="reports/2026-12-02_daily.pdf"><img src="previews/latest-2.png" width="32%" alt="p.2"></a> <a href="reports/2026-12-02_daily.pdf"><img src="previews/latest-3.png" width="32%" alt="p.3"></a> <a href="reports/2026-12-02_daily.pdf"><img src="previews/latest-4.png" width="32%" alt="p.4"></a> <a href="reports/2026-12-02_daily.pdf"><img src="previews/latest-5.png" width="32%" alt="p.5"></a> <a href="reports/2026-12-02_daily.pdf"><img src="previews/latest-6.png" width="32%" alt="p.6"></a></p>
+<p><a href="reports/2026-12-03_daily.pdf"><img src="previews/latest-1.png" width="32%" alt="p.1"></a> <a href="reports/2026-12-03_daily.pdf"><img src="previews/latest-2.png" width="32%" alt="p.2"></a> <a href="reports/2026-12-03_daily.pdf"><img src="previews/latest-3.png" width="32%" alt="p.3"></a> <a href="reports/2026-12-03_daily.pdf"><img src="previews/latest-4.png" width="32%" alt="p.4"></a> <a href="reports/2026-12-03_daily.pdf"><img src="previews/latest-5.png" width="32%" alt="p.5"></a> <a href="reports/2026-12-03_daily.pdf"><img src="previews/latest-6.png" width="32%" alt="p.6"></a></p>
 
 ## 전망 추적
 
@@ -34,28 +34,29 @@
 
 | ID | 경계선 | 현재 | 상태 | 재검토 대상 |
 |---|---|---|---|---|
-| W-001 | 美 10년물 5.2% 위험 경계선 | 4.93% (11/30) | 경계선 아래 | F-010, F-007 |
+| W-001 | 美 10년물 5.2% 위험 경계선 | 5.06% (12/01) | 경계선 아래 | F-010, F-007 |
 
 | ID | 전망 | 기준일 | 판정 | 현재 | 상태 |
 |---|---|---|---|---|---|
-| [F-002](theses/F-002.md) | 로봇 → 대형 배터리 → 양극재 순환매 | 11/24 | D+20 / D+40 | 로봇 +12.2%p · 대형 배터리 +3.4%p · 양극재 +12.0%p | 진행 중 (D+5) |
-| [F-003](theses/F-003.md) | 로봇주 시장 대비 강세 지속 | 11/24 | D+10 / 2027-01-08 | 초과수익 +12.2%p | 진행 중 |
+| [F-002](theses/F-002.md) | 로봇 → 대형 배터리 → 양극재 순환매 | 11/24 | D+20 / D+40 | 로봇 +5.1%p · 대형 배터리 -1.2%p · 양극재 +3.1%p | 진행 중 (D+6) |
+| [F-003](theses/F-003.md) | 로봇주 시장 대비 강세 지속 | 11/24 | D+10 / 2027-01-08 | 초과수익 +5.1%p | 진행 중 |
 | [F-005](theses/F-005.md) | 12월 FOMC 기준금리 인상 | 11/26 | 2026-12-09 | 등록 시점 CME FedWatch 12월 인상 확률 97.8% (리포트 기재) | 결과 대기 |
-| [F-006](theses/F-006.md) | 美 10년물 1주 보합 (4.79~5.04%) | 11/24 | 2026-12-02 | 4.93% (11/30) · 범위 4.79~5.04% | 진행 중 · 범위 안 |
-| [F-007](theses/F-007.md) | 12월 코스닥 성장주 우위 | 11/27 | 2026-12-30 | 코스닥 +3.2% · 코스피 +7.5% (차 -4.3%p) | 진행 중 · 뒤짐 |
-| [F-008](theses/F-008.md) | 로봇주 CES 직후 조정 → 재상승 | 11/27 | 01/08 → 01/15 → 01/29 | 바스켓 +8.6% (기준일 대비) | 시작 전 (01/08) |
+| [F-006](theses/F-006.md) | 美 10년물 1주 보합 (4.79~5.04%) | 11/24 | 2026-12-02 | 5.06% (12/01) · 범위 4.79~5.04% | 진행 중 · 범위 밖 |
+| [F-007](theses/F-007.md) | 12월 코스닥 성장주 우위 | 11/27 | 2026-12-30 | 코스닥 +3.3% · 코스피 +8.8% (차 -5.5%p) | 진행 중 · 뒤짐 |
+| [F-008](theses/F-008.md) | 로봇주 CES 직후 조정 → 재상승 | 11/27 | 01/08 → 01/15 → 01/29 | 바스켓 +3.3% (기준일 대비) | 시작 전 (01/08) |
 | [F-009](theses/F-009.md) | 2027년 상반기 주도 산업: 로봇·휴머노이드 | 12/30 | 2027-06-30 | - | 시작 전 (12/30) |
-| [F-010](theses/F-010.md) | 반도체 12/15까지 혼조, 매물대 돌파 시 산타랠리 | 11/30 | 12/15 / 12/30 | 바스켓 +2.4% (허용 ±10%) | ① 진행 중 · 범위 안 · ② 대기 · ③ 진행 중 (12월 +2.4% vs 전년 +21.1%) |
+| [F-010](theses/F-010.md) | 반도체 12/15까지 혼조, 매물대 돌파 시 산타랠리 | 11/30 | 12/15 / 12/30 | 바스켓 +0.9% (허용 ±10%) | ① 진행 중 · 범위 안 · ② 대기 · ③ 진행 중 (12월 +0.9% vs 전년 +21.1%) |
 
 <p><a href="theses/F-002.md"><img src="tracking/charts/F-002.png" width="32%" alt="F-002"></a> <a href="theses/F-003.md"><img src="tracking/charts/F-003.png" width="32%" alt="F-003"></a> <a href="theses/F-006.md"><img src="tracking/charts/F-006.png" width="32%" alt="F-006"></a> <a href="theses/F-007.md"><img src="tracking/charts/F-007.png" width="32%" alt="F-007"></a> <a href="theses/F-008.md"><img src="tracking/charts/F-008.png" width="32%" alt="F-008"></a> <a href="theses/F-010.md"><img src="tracking/charts/F-010.png" width="32%" alt="F-010"></a>
 <a href="theses/F-010.md"><img src="tracking/charts/F-010-zones.png" width="64%" alt="F-010 zones"></a></p>
 
-<sub>마지막 갱신: 2026-12-01 종가 · 데이터: KRX 일별 종가</sub>
+<sub>마지막 갱신: 2026-12-02 종가 · 데이터: KRX 일별 종가</sub>
 
 ## 리포트 목록
 
 | 날짜 | 구분 | 제목 |
 |---|---|---|
+| 2026-12-03 (목) | Daily | [젠슨황 악재 또 터질까](reports/2026-12-03_daily.pdf) |
 | 2026-12-02 (수) | Daily | [반도체 규제 3 Act](reports/2026-12-02_daily.pdf) |
 | 2026-12-01 (화) | Daily | [돌아온 매수세](reports/2026-12-01_daily.pdf) |
 | 2026-11-30 (월) | Daily | [증안펀드, 시장 바닥 형성하나?](reports/2026-11-30_daily.pdf) |

@@ -46,8 +46,9 @@
 | [F-008](theses/F-008.md) | 로봇주 CES 직후 조정 → 재상승 | 11/27 | 01/08 → 01/15 → 01/29 | 바스켓 +8.8% (기준일 대비) | 시작 전 (01/08) |
 | [F-009](theses/F-009.md) | 2027년 상반기 주도 산업: 로봇·휴머노이드 | 12/30 | 2027-06-30 | - | 시작 전 (12/30) |
 | [F-010](theses/F-010.md) | 반도체 12/15까지 혼조, 매물대 돌파 시 산타랠리 | 11/30 | 12/15 / 12/30 | 바스켓 +5.7% (허용 ±10%) | ① 진행 중 · 범위 안 · ② 대기 · ③ 진행 중 (12월 +5.7% vs 전년 +21.1%) |
+| [F-011](theses/F-011.md) | 美 10년물 12/10 보합 (4.96~5.20%) | 12/03 | 2026-12-10 | 5.07% (12/02) · 범위 4.96~5.20% | 진행 중 · 범위 안 |
 
-<p><a href="theses/F-002.md"><img src="tracking/charts/F-002.png" width="32%" alt="F-002"></a> <a href="theses/F-003.md"><img src="tracking/charts/F-003.png" width="32%" alt="F-003"></a> <a href="theses/F-006.md"><img src="tracking/charts/F-006.png" width="32%" alt="F-006"></a> <a href="theses/F-007.md"><img src="tracking/charts/F-007.png" width="32%" alt="F-007"></a> <a href="theses/F-008.md"><img src="tracking/charts/F-008.png" width="32%" alt="F-008"></a> <a href="theses/F-010.md"><img src="tracking/charts/F-010.png" width="32%" alt="F-010"></a>
+<p><a href="theses/F-002.md"><img src="tracking/charts/F-002.png" width="32%" alt="F-002"></a> <a href="theses/F-003.md"><img src="tracking/charts/F-003.png" width="32%" alt="F-003"></a> <a href="theses/F-006.md"><img src="tracking/charts/F-006.png" width="32%" alt="F-006"></a> <a href="theses/F-007.md"><img src="tracking/charts/F-007.png" width="32%" alt="F-007"></a> <a href="theses/F-008.md"><img src="tracking/charts/F-008.png" width="32%" alt="F-008"></a> <a href="theses/F-010.md"><img src="tracking/charts/F-010.png" width="32%" alt="F-010"></a> <a href="theses/F-011.md"><img src="tracking/charts/F-011.png" width="32%" alt="F-011"></a>
 <a href="theses/F-010.md"><img src="tracking/charts/F-010-zones.png" width="64%" alt="F-010 zones"></a></p>
 
 <sub>마지막 갱신: 2026-12-03 종가 · 데이터: KRX 일별 종가</sub>

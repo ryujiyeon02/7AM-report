@@ -101,5 +101,15 @@
     "status": "① 진행 중 · 범위 안 · ② 대기 · ③ 진행 중 (12월 +5.7% vs 전년 +21.1%)",
     "zones_chart": "tracking/charts/F-010-zones.png",
     "chart": "tracking/charts/F-010.png"
+  },
+  {
+    "id": "F-011",
+    "title": "美 10년물 12/10 보합 (4.96~5.20%)",
+    "baseline": "2026-12-03",
+    "last": "2026-12-02",
+    "judge_date": "2026-12-10",
+    "now": "5.07% (12/02) · 범위 4.96~5.20%",
+    "status": "진행 중 · 범위 안",
+    "chart": "tracking/charts/F-011.png"
   }
 ]

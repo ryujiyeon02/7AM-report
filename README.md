@@ -19,11 +19,11 @@
 
 ## 최신 리포트
 
-### [개인 리스크와 반도체 산업](reports/2026-12-04_daily.pdf)
-*평가 차별화와 다시 시작된 D램 공급 부족*  
-2026-12-04 (금) · Daily
+### [AI의 다음 시험대는 자금조달](reports/2026-12-22_daily.pdf)
+*빅테크 회사들의 자금조달 전쟁*  
+2026-12-22 (화) · Daily
 
-<p><a href="reports/2026-12-04_daily.pdf"><img src="previews/latest-1.png" width="32%" alt="p.1"></a> <a href="reports/2026-12-04_daily.pdf"><img src="previews/latest-2.png" width="32%" alt="p.2"></a> <a href="reports/2026-12-04_daily.pdf"><img src="previews/latest-3.png" width="32%" alt="p.3"></a> <a href="reports/2026-12-04_daily.pdf"><img src="previews/latest-4.png" width="32%" alt="p.4"></a> <a href="reports/2026-12-04_daily.pdf"><img src="previews/latest-5.png" width="32%" alt="p.5"></a> <a href="reports/2026-12-04_daily.pdf"><img src="previews/latest-6.png" width="32%" alt="p.6"></a></p>
+<p><a href="reports/2026-12-22_daily.pdf"><img src="previews/latest-1.png" width="32%" alt="p.1"></a> <a href="reports/2026-12-22_daily.pdf"><img src="previews/latest-2.png" width="32%" alt="p.2"></a> <a href="reports/2026-12-22_daily.pdf"><img src="previews/latest-3.png" width="32%" alt="p.3"></a> <a href="reports/2026-12-22_daily.pdf"><img src="previews/latest-4.png" width="32%" alt="p.4"></a> <a href="reports/2026-12-22_daily.pdf"><img src="previews/latest-5.png" width="32%" alt="p.5"></a> <a href="reports/2026-12-22_daily.pdf"><img src="previews/latest-6.png" width="32%" alt="p.6"></a></p>
 
 ## 전망 추적
 
@@ -57,6 +57,7 @@
 
 | 날짜 | 구분 | 제목 |
 |---|---|---|
+| 2026-12-22 (화) | Daily | [AI의 다음 시험대는 자금조달](reports/2026-12-22_daily.pdf) |
 | 2026-12-04 (금) | Daily | [개인 리스크와 반도체 산업](reports/2026-12-04_daily.pdf) |
 | 2026-12-03 (목) | Daily | [젠슨황 악재 또 터질까](reports/2026-12-03_daily.pdf) |
 | 2026-12-02 (수) | Daily | [반도체 규제 3 Act](reports/2026-12-02_daily.pdf) |

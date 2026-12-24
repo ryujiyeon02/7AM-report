@@ -19,11 +19,11 @@
 
 ## 최신 리포트
 
-### [수출통제, 장비와 연산력까지](reports/2026-12-23_daily.pdf)
-*PCE가 다음 분기점*  
-2026-12-23 (수) · Daily
+### [거부권 변수로 되살아난 엔비디아](reports/2026-12-24_daily.pdf)
+*근원 PCE 3.4%, 논쟁은 3월 인상으로*  
+2026-12-24 (목) · Daily
 
-<p><a href="reports/2026-12-23_daily.pdf"><img src="previews/latest-1.png" width="32%" alt="p.1"></a> <a href="reports/2026-12-23_daily.pdf"><img src="previews/latest-2.png" width="32%" alt="p.2"></a> <a href="reports/2026-12-23_daily.pdf"><img src="previews/latest-3.png" width="32%" alt="p.3"></a> <a href="reports/2026-12-23_daily.pdf"><img src="previews/latest-4.png" width="32%" alt="p.4"></a> <a href="reports/2026-12-23_daily.pdf"><img src="previews/latest-5.png" width="32%" alt="p.5"></a> <a href="reports/2026-12-23_daily.pdf"><img src="previews/latest-6.png" width="32%" alt="p.6"></a></p>
+<p><a href="reports/2026-12-24_daily.pdf"><img src="previews/latest-1.png" width="32%" alt="p.1"></a> <a href="reports/2026-12-24_daily.pdf"><img src="previews/latest-2.png" width="32%" alt="p.2"></a> <a href="reports/2026-12-24_daily.pdf"><img src="previews/latest-3.png" width="32%" alt="p.3"></a> <a href="reports/2026-12-24_daily.pdf"><img src="previews/latest-4.png" width="32%" alt="p.4"></a> <a href="reports/2026-12-24_daily.pdf"><img src="previews/latest-5.png" width="32%" alt="p.5"></a> <a href="reports/2026-12-24_daily.pdf"><img src="previews/latest-6.png" width="32%" alt="p.6"></a></p>
 
 ## 전망 추적
 
@@ -58,6 +58,7 @@
 
 | 날짜 | 구분 | 제목 |
 |---|---|---|
+| 2026-12-24 (목) | Daily | [거부권 변수로 되살아난 엔비디아](reports/2026-12-24_daily.pdf) |
 | 2026-12-23 (수) | Daily | [수출통제, 장비와 연산력까지](reports/2026-12-23_daily.pdf) |
 | 2026-12-22 (화) | Daily | [AI의 다음 시험대는 자금조달](reports/2026-12-22_daily.pdf) |
 | 2026-12-04 (금) | Daily | [개인 리스크와 반도체 산업](reports/2026-12-04_daily.pdf) |
